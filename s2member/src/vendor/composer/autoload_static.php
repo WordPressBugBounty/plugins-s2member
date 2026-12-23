@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit7f9a0adee3277d71a0a51ebfa9c567b0
+class ComposerStaticInit111cf7ddbddef2151f8abe3b9adb1634
 {
     public static $files = array (
         '5255c38a0faeba867671b61dfda6d864' => __DIR__ . '/..' . '/paragonie/random_compat/lib/random.php',
@@ -30,7 +30,7 @@ class ComposerStaticInit7f9a0adee3277d71a0a51ebfa9c567b0
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->classMap = ComposerStaticInit7f9a0adee3277d71a0a51ebfa9c567b0::$classMap;
+            $loader->classMap = ComposerStaticInit111cf7ddbddef2151f8abe3b9adb1634::$classMap;
 
         }, null, ClassLoader::class);
     }
